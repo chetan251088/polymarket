@@ -1,0 +1,270 @@
+uv run python main.py
+2026-02-15T15:39:02.288561+00:00 [info     ] polymarket_btc_scalper         dashboard_port=8080 mode=DRY_RUN version=1.0.0
+2026-02-15T15:39:02.290728+00:00 [info     ] bot_starting                   dry_run=True mode=DRY_RUN
+2026-02-15T15:39:02.294160+00:00 [info     ] database_initialized           path=data/bot.db
+2026-02-15T15:39:02.294389+00:00 [info     ] alerts_disabled
+2026-02-15T15:39:03.552928+00:00 [info     ] api_creds_derived              api_key=42d2e9d9...
+2026-02-15T15:39:03.556393+00:00 [info     ] auth_initialized               signature_type=0
+2026-02-15T15:39:03.556737+00:00 [info     ] bot_started                    components=all_initialized
+2026-02-15T15:39:03.577243+00:00 [info     ] chainlink_monitor_started      mode=rtds+fallback
+2026-02-15T15:39:03.577719+00:00 [info     ] scanner_started                interval=10
+2026-02-15T15:39:03.598433+00:00 [info     ] ws_manager_starting
+2026-02-15T15:39:04.139932+00:00 [info     ] bybit_connected
+2026-02-15T15:39:04.407321+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:39:04.459629+00:00 [info     ] binance_connected
+2026-02-15T15:39:04.591375+00:00 [info     ] rtds_chainlink_ws_connected
+2026-02-15T15:39:04.591965+00:00 [info     ] rtds_chainlink_subscribed      topic=crypto_prices_chainlink
+2026-02-15T15:39:04.603748+00:00 [info     ] rtds_binance_ws_connected
+2026-02-15T15:39:04.604170+00:00 [info     ] rtds_binance_subscribed        topic=crypto_prices
+2026-02-15T15:39:04.617525+00:00 [info     ] rtds_connected                 symbol=btc/usd topic=crypto_prices_chainlink
+2026-02-15T15:39:05.021610+00:00 [info     ] coinbase_connected
+2026-02-15T15:39:13.587523+00:00 [info     ] btc_5min_markets_found         count=301
+2026-02-15T15:39:13.747510+00:00 [info     ] scan_complete                  active=2 current=1377157 new=2 total=2
+2026-02-15T15:39:14.223841+00:00 [info     ] reference_price_set            btc_price=$69,031.70 market=1377157
+2026-02-15T15:39:14.224223+00:00 [info     ] reference_price_set            price=69031.7013075
+2026-02-15T15:39:14.633084+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:39:14.633333+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:39:16.131448+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:39:26.341105+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:39:26.341422+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:39:27.873078+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:39:38.100779+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:39:38.101018+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:39:39.617601+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:39:45.871587+00:00 [info     ] btc_5min_markets_found         count=301
+2026-02-15T15:39:46.008398+00:00 [info     ] scan_complete                  active=2 current=1377157 new=0 total=2
+2026-02-15T15:39:46.687079+00:00 [info     ] reference_price_set            btc_price=$69,019.15 market=1377157
+2026-02-15T15:39:46.687324+00:00 [info     ] reference_price_set            price=69019.15100690872
+2026-02-15T15:39:49.844876+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:39:49.861479+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:39:51.371446+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:40:00.384575+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=100.0
+2026-02-15T15:40:00.707660+00:00 [info     ] exec_price_line                best_ask=0.55 best_bid=0.52 est_entry=0.56038446 limit=0.571 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:40:00.708124+00:00 [info     ] dry_run_order                  order_type=FOK price=0.571 side=BUY size=196.078431372549 token_id=7094488464287135...
+2026-02-15T15:40:00.708582+00:00 [info     ] position_opened                id=pos_37dd8fd6b0a7 price=0.56038446 side=UP size=100.0
+2026-02-15T15:40:00.708970+00:00 [info     ] entry_executed                 btc_price=69065.86130431449 confidence=1.00 edge=29.00% position_id=pos_37dd8fd6b0a7 price=0.51 side=UP size=100.0
+2026-02-15T15:40:00.709522+00:00 [info     ] reference_price_set            btc_price=$69,047.72 market=1377158
+2026-02-15T15:40:00.709933+00:00 [info     ] reference_price_set            price=69047.72260862899
+2026-02-15T15:40:01.730707+00:00 [info     ] btc_5min_markets_found         count=301
+2026-02-15T15:40:01.922910+00:00 [info     ] scan_complete                  active=2 current=1377158 new=1 total=3
+2026-02-15T15:40:01.931207+00:00 [info     ] exec_price_line                best_ask=0.55 best_bid=0.54 est_exit=0.5294032512388 limit=0.519 mark_px=0.51 phase=exit token=7094488464287135
+2026-02-15T15:40:01.931585+00:00 [info     ] dry_run_order                  order_type=FAK price=0.519 side=SELL size=178.448917016721 token_id=7094488464287135...
+2026-02-15T15:40:01.931984+00:00 [info     ] position_closed                daily_pnl=$-5.53 exit_price=0.5294032512388 id=pos_37dd8fd6b0a7 pnl=$-5.53
+2026-02-15T15:40:01.932379+00:00 [info     ] exit_executed                  hold_time=1s pnl=$-5.53 position_id=pos_37dd8fd6b0a7 reason=stop_loss_hit_-8.99%
+2026-02-15T15:40:01.933615+00:00 [info     ] reference_price_set            btc_price=$69,048.20 market=1377158
+2026-02-15T15:40:01.933999+00:00 [info     ] reference_price_set            price=69048.19742
+2026-02-15T15:40:01.937620+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:40:01.938106+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:40:03.446997+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:40:07.360946+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=100.0
+2026-02-15T15:40:07.559330+00:00 [info     ] exec_price_line                best_ask=0.54 best_bid=0.52 est_entry=0.54 limit=0.541 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:40:07.559778+00:00 [info     ] dry_run_order                  order_type=FOK price=0.541 side=BUY size=204.08163265306123 token_id=1123907959412653...
+2026-02-15T15:40:07.560161+00:00 [info     ] position_opened                id=pos_8c7524f15a63 price=0.54 side=DOWN size=100.0
+2026-02-15T15:40:07.560541+00:00 [info     ] entry_executed                 btc_price=69047.67908624999 confidence=1.00 edge=31.00% position_id=pos_8c7524f15a63 price=0.49 side=DOWN size=100.0
+2026-02-15T15:40:08.339066+00:00 [info     ] exec_price_line                best_ask=0.55 best_bid=0.53 est_exit=0.52297 limit=0.519 mark_px=0.49 phase=exit token=1123907959412653
+2026-02-15T15:40:08.339667+00:00 [info     ] dry_run_order                  order_type=FAK price=0.519 side=SELL size=185.18518518518516 token_id=1123907959412653...
+2026-02-15T15:40:08.341199+00:00 [info     ] position_closed                daily_pnl=$-8.68 exit_price=0.52297 id=pos_8c7524f15a63 pnl=$-3.15
+2026-02-15T15:40:08.343033+00:00 [info     ] exit_executed                  hold_time=1s pnl=$-3.15 position_id=pos_8c7524f15a63 reason=stop_loss_hit_-9.26%
+2026-02-15T15:40:12.401809+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=50.0
+2026-02-15T15:40:12.566392+00:00 [info     ] exec_price_line                best_ask=0.52 best_bid=0.51 est_entry=0.528674 limit=0.531 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:40:12.566666+00:00 [info     ] dry_run_order                  order_type=FOK price=0.531 side=BUY size=98.0392156862745 token_id=7094488464287135...
+2026-02-15T15:40:12.567003+00:00 [info     ] position_opened                id=pos_e1e82788acb3 price=0.528674 side=UP size=50.0
+2026-02-15T15:40:12.567268+00:00 [info     ] entry_executed                 btc_price=69057.97 confidence=1.00 edge=29.00% position_id=pos_e1e82788acb3 price=0.51 side=UP size=50.0
+2026-02-15T15:40:13.707666+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:40:13.708071+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:40:15.242828+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:40:17.558727+00:00 [info     ] btc_5min_markets_found         count=301
+2026-02-15T15:40:17.723584+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:40:18.505040+00:00 [info     ] reference_price_set            btc_price=$69,045.24 market=1377158
+2026-02-15T15:40:18.505301+00:00 [info     ] reference_price_set            price=69045.23580472679
+2026-02-15T15:40:19.364219+00:00 [info     ] exec_price_line                best_ask=0.52 best_bid=0.5 est_exit=0.5 limit=0.499 mark_px=0.51 phase=exit token=7094488464287135
+2026-02-15T15:40:19.364526+00:00 [info     ] dry_run_order                  order_type=FAK price=0.499 side=SELL size=94.57624169147716 token_id=7094488464287135...
+2026-02-15T15:40:19.364761+00:00 [info     ] position_closed                daily_pnl=$-11.39 exit_price=0.5 id=pos_e1e82788acb3 pnl=$-2.71
+2026-02-15T15:40:19.364962+00:00 [info     ] exit_executed                  hold_time=7s pnl=$-2.71 position_id=pos_e1e82788acb3 reason=momentum_died_unprofitable
+2026-02-15T15:40:21.723418+00:00 [warning  ] consecutive_losses             count=3
+2026-02-15T15:40:21.723675+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=50.0
+2026-02-15T15:40:21.902349+00:00 [info     ] exec_price_line                best_ask=0.54 best_bid=0.53 est_entry=0.54705424 limit=0.551 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:40:21.902650+00:00 [info     ] dry_run_order                  order_type=FOK price=0.551 side=BUY size=98.0392156862745 token_id=7094488464287135...
+2026-02-15T15:40:21.902894+00:00 [info     ] position_opened                id=pos_31988843f607 price=0.54705424 side=UP size=50.0
+2026-02-15T15:40:21.903135+00:00 [info     ] entry_executed                 btc_price=69060.92299680487 confidence=1.00 edge=29.00% position_id=pos_31988843f607 price=0.51 side=UP size=50.0
+2026-02-15T15:40:22.361474+00:00 [info     ] exec_price_line                best_ask=0.54 best_bid=0.53 est_exit=0.5284180706451199 limit=0.519 mark_px=0.51 phase=exit token=7094488464287135
+2026-02-15T15:40:22.361747+00:00 [info     ] dry_run_order                  order_type=FAK price=0.519 side=SELL size=91.39861524517202 token_id=7094488464287135...
+2026-02-15T15:40:22.362014+00:00 [info     ] position_closed                daily_pnl=$-13.10 exit_price=0.5284180706451199 id=pos_31988843f607 pnl=$-1.70
+2026-02-15T15:40:22.362211+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-1.70 position_id=pos_31988843f607 reason=stop_loss_hit_-6.77%
+2026-02-15T15:40:25.474348+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:40:25.474713+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:40:27.026875+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:40:30.954594+00:00 [warning  ] consecutive_losses             count=4
+2026-02-15T15:40:30.954854+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=50.0
+2026-02-15T15:40:31.144960+00:00 [info     ] exec_price_line                best_ask=0.57 best_bid=0.56 est_entry=0.57048748 limit=0.581 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:40:31.148763+00:00 [info     ] dry_run_order                  order_type=FOK price=0.581 side=BUY size=98.0392156862745 token_id=7094488464287135...
+2026-02-15T15:40:31.155722+00:00 [info     ] position_opened                id=pos_e976e6aa5652 price=0.57048748 side=UP size=50.0
+2026-02-15T15:40:31.158451+00:00 [info     ] entry_executed                 btc_price=69062.32866438442 confidence=1.00 edge=29.00% position_id=pos_e976e6aa5652 price=0.51 side=UP size=50.0
+2026-02-15T15:40:31.367816+00:00 [info     ] exec_price_line                best_ask=0.57 best_bid=0.56 est_exit=0.55310459286616 limit=0.549 mark_px=0.51 phase=exit token=7094488464287135
+2026-02-15T15:40:31.368293+00:00 [info     ] dry_run_order                  order_type=FAK price=0.549 side=SELL size=87.6443423438495 token_id=7094488464287135...
+2026-02-15T15:40:31.368615+00:00 [info     ] position_closed                daily_pnl=$-14.62 exit_price=0.55310459286616 id=pos_e976e6aa5652 pnl=$-1.52
+2026-02-15T15:40:31.368850+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-1.52 position_id=pos_e976e6aa5652 reason=stop_loss_hit_-10.60%
+2026-02-15T15:40:31.756273+00:00 [info     ] btc_5min_markets_found         count=301
+2026-02-15T15:40:31.948671+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:40:32.199200+00:00 [info     ] reference_price_set            btc_price=$69,047.31 market=1377158
+2026-02-15T15:40:32.199977+00:00 [info     ] reference_price_set            price=69047.31486456549
+2026-02-15T15:40:36.487977+00:00 [warning  ] consecutive_losses             count=5
+2026-02-15T15:40:36.488748+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=50.0
+2026-02-15T15:40:36.686601+00:00 [info     ] exec_price_line                best_ask=0.58 best_bid=0.57 est_entry=0.5869124600000001 limit=0.591 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:40:36.687072+00:00 [info     ] dry_run_order                  order_type=FOK price=0.591 side=BUY size=98.0392156862745 token_id=7094488464287135...
+2026-02-15T15:40:36.687681+00:00 [info     ] position_opened                id=pos_fddb153f55e6 price=0.5869124600000001 side=UP size=50.0
+2026-02-15T15:40:36.688065+00:00 [info     ] entry_executed                 btc_price=69064.175 confidence=1.00 edge=29.00% position_id=pos_fddb153f55e6 price=0.51 side=UP size=50.0
+2026-02-15T15:40:36.913732+00:00 [info     ] exec_price_line                best_ask=0.58 best_bid=0.56 est_exit=0.5594434214814 limit=0.549 mark_px=0.51 phase=exit token=7094488464287135
+2026-02-15T15:40:36.913997+00:00 [info     ] dry_run_order                  order_type=FAK price=0.549 side=SELL size=85.19158035936057 token_id=7094488464287135...
+2026-02-15T15:40:36.914283+00:00 [info     ] position_closed                daily_pnl=$-16.96 exit_price=0.5594434214814 id=pos_fddb153f55e6 pnl=$-2.34
+2026-02-15T15:40:36.914471+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-2.34 position_id=pos_fddb153f55e6 reason=stop_loss_hit_-13.10%
+2026-02-15T15:40:37.262853+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:40:37.263120+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:40:38.735963+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:40:45.544039+00:00 [info     ] btc_5min_markets_found         count=301
+2026-02-15T15:40:45.663021+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:40:46.114648+00:00 [info     ] reference_price_set            btc_price=$69,046.51 market=1377158
+2026-02-15T15:40:46.114905+00:00 [info     ] reference_price_set            price=69046.50573871897
+2026-02-15T15:40:48.958161+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:40:48.958405+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:40:50.477705+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:41:00.708223+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:41:00.708467+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:41:01.262559+00:00 [warning  ] consecutive_losses             count=6
+2026-02-15T15:41:01.262771+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:01.463666+00:00 [info     ] exec_price_line                best_ask=0.56 best_bid=0.55 est_entry=0.56639556 limit=0.571 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:41:01.463910+00:00 [info     ] dry_run_order                  order_type=FOK price=0.571 side=BUY size=102.04081632653062 token_id=1123907959412653...
+2026-02-15T15:41:01.464157+00:00 [info     ] position_opened                id=pos_2ec4f4da6c1c price=0.56639556 side=DOWN size=50.0
+2026-02-15T15:41:01.464370+00:00 [info     ] entry_executed                 btc_price=69045.278155 confidence=1.00 edge=31.00% position_id=pos_2ec4f4da6c1c price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:01.507704+00:00 [warning  ] rtds_typed_cb_error            error="'1377158'" source=chainlink
+2026-02-15T15:41:01.629744+00:00 [info     ] exec_price_line                best_ask=0.59 best_bid=0.56 est_exit=0.5522655822400001 limit=0.549 mark_px=0.49 phase=exit token=1123907959412653
+2026-02-15T15:41:01.630322+00:00 [info     ] dry_run_order                  order_type=FAK price=0.549 side=SELL size=88.27752816423914 token_id=1123907959412653...
+2026-02-15T15:41:01.630875+00:00 [info     ] position_closed                daily_pnl=$-18.21 exit_price=0.5522655822400001 id=pos_2ec4f4da6c1c pnl=$-1.25
+2026-02-15T15:41:01.631276+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-1.25 position_id=pos_2ec4f4da6c1c reason=stop_loss_hit_-13.49%
+2026-02-15T15:41:02.197054+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:41:06.365141+00:00 [warning  ] consecutive_losses             count=7
+2026-02-15T15:41:06.365424+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:06.599917+00:00 [info     ] exec_price_line                best_ask=0.65 best_bid=0.63 est_entry=0.65 limit=0.651 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:41:06.600186+00:00 [info     ] dry_run_order                  order_type=FOK price=0.651 side=BUY size=102.04081632653062 token_id=1123907959412653...
+2026-02-15T15:41:06.600462+00:00 [info     ] position_opened                id=pos_4d29c9f8ad9a price=0.65 side=DOWN size=50.0
+2026-02-15T15:41:06.600626+00:00 [info     ] entry_executed                 btc_price=69029.76745404248 confidence=1.00 edge=31.00% position_id=pos_4d29c9f8ad9a price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:06.815253+00:00 [info     ] exec_price_line                best_ask=0.65 best_bid=0.63 est_exit=0.6225999999999999 limit=0.619 mark_px=0.49 phase=exit token=1123907959412653
+2026-02-15T15:41:06.815507+00:00 [info     ] dry_run_order                  order_type=FAK price=0.619 side=SELL size=76.92307692307692 token_id=1123907959412653...
+2026-02-15T15:41:06.815746+00:00 [info     ] position_closed                daily_pnl=$-20.32 exit_price=0.6225999999999999 id=pos_4d29c9f8ad9a pnl=$-2.11
+2026-02-15T15:41:06.815976+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-2.11 position_id=pos_4d29c9f8ad9a reason=stop_loss_hit_-24.62%
+2026-02-15T15:41:11.695225+00:00 [warning  ] consecutive_losses             count=8
+2026-02-15T15:41:11.695720+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:11.888464+00:00 [info     ] exec_price_line                best_ask=0.65 best_bid=0.63 est_entry=0.65 limit=0.651 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:41:11.888699+00:00 [info     ] dry_run_order                  order_type=FOK price=0.651 side=BUY size=102.04081632653062 token_id=1123907959412653...
+2026-02-15T15:41:11.888929+00:00 [info     ] position_opened                id=pos_7138feadec88 price=0.65 side=DOWN size=50.0
+2026-02-15T15:41:11.889185+00:00 [info     ] entry_executed                 btc_price=69028.66359372603 confidence=1.00 edge=31.00% position_id=pos_7138feadec88 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:12.361133+00:00 [info     ] exec_price_line                best_ask=0.65 best_bid=0.63 est_exit=0.6254938 limit=0.619 mark_px=0.49 phase=exit token=1123907959412653
+2026-02-15T15:41:12.361444+00:00 [info     ] dry_run_order                  order_type=FAK price=0.619 side=SELL size=76.92307692307692 token_id=1123907959412653...
+2026-02-15T15:41:12.361731+00:00 [info     ] position_closed                daily_pnl=$-22.20 exit_price=0.6254938 id=pos_7138feadec88 pnl=$-1.89
+2026-02-15T15:41:12.362032+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-1.89 position_id=pos_7138feadec88 reason=stop_loss_hit_-24.62%
+2026-02-15T15:41:12.417660+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:41:12.417897+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:41:13.929979+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:41:16.973644+00:00 [warning  ] consecutive_losses             count=9
+2026-02-15T15:41:16.973890+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:17.138836+00:00 [info     ] exec_price_line                best_ask=0.65 best_bid=0.64 est_entry=0.65 limit=0.651 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:41:17.139073+00:00 [info     ] dry_run_order                  order_type=FOK price=0.651 side=BUY size=102.04081632653062 token_id=1123907959412653...
+2026-02-15T15:41:17.139314+00:00 [info     ] position_opened                id=pos_a8982a54cba1 price=0.65 side=DOWN size=50.0
+2026-02-15T15:41:17.139524+00:00 [info     ] entry_executed                 btc_price=69024.13332418326 confidence=1.00 edge=31.00% position_id=pos_a8982a54cba1 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:17.302336+00:00 [info     ] exec_price_line                best_ask=0.65 best_bid=0.64 est_exit=0.64 limit=0.639 mark_px=0.49 phase=exit token=1123907959412653
+2026-02-15T15:41:17.302568+00:00 [info     ] dry_run_order                  order_type=FAK price=0.639 side=SELL size=76.92307692307692 token_id=1123907959412653...
+2026-02-15T15:41:17.302724+00:00 [info     ] position_closed                daily_pnl=$-22.97 exit_price=0.64 id=pos_a8982a54cba1 pnl=$-0.77
+2026-02-15T15:41:17.302860+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-0.77 position_id=pos_a8982a54cba1 reason=stop_loss_hit_-24.62%
+2026-02-15T15:41:22.135885+00:00 [warning  ] consecutive_losses             count=10
+2026-02-15T15:41:22.136140+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:22.350516+00:00 [info     ] exec_price_line                best_ask=0.7 best_bid=0.69 est_entry=0.70719034 limit=0.711 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:41:22.350795+00:00 [info     ] dry_run_order                  order_type=FOK price=0.711 side=BUY size=102.04081632653062 token_id=1123907959412653...
+2026-02-15T15:41:22.351067+00:00 [info     ] position_opened                id=pos_9c9b79b0f021 price=0.70719034 side=DOWN size=50.0
+2026-02-15T15:41:22.351294+00:00 [info     ] entry_executed                 btc_price=69016.38918377165 confidence=1.00 edge=31.00% position_id=pos_9c9b79b0f021 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:22.530088+00:00 [info     ] exec_price_line                best_ask=0.7 best_bid=0.69 est_exit=0.69 limit=0.689 mark_px=0.49 phase=exit token=1123907959412653
+2026-02-15T15:41:22.530606+00:00 [info     ] dry_run_order                  order_type=FAK price=0.689 side=SELL size=70.7023232246074 token_id=1123907959412653...
+2026-02-15T15:41:22.531189+00:00 [info     ] position_closed                daily_pnl=$-24.19 exit_price=0.69 id=pos_9c9b79b0f021 pnl=$-1.22
+2026-02-15T15:41:22.531637+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-1.22 position_id=pos_9c9b79b0f021 reason=stop_loss_hit_-30.71%
+2026-02-15T15:41:24.145964+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:41:24.146208+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:41:25.677382+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:41:35.905367+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:41:35.905907+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:41:37.394869+00:00 [warning  ] consecutive_losses             count=11
+2026-02-15T15:41:37.395119+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:37.580515+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:41:37.589150+00:00 [info     ] exec_price_line                best_ask=0.54 best_bid=0.5 est_entry=0.55118 limit=0.561 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:41:37.589497+00:00 [info     ] skip_entry_thin_liquidity      available=$56.24 required=$50.00 slippage=2.07% token=1123907959412653
+2026-02-15T15:41:43.014682+00:00 [warning  ] consecutive_losses             count=11
+2026-02-15T15:41:43.015008+00:00 [info     ] trade_approved                 market_id=1377158 price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:43.205352+00:00 [info     ] exec_price_line                best_ask=0.61 best_bid=0.59 est_entry=0.61 limit=0.611 phase=entry signal_px=0.49 token=1123907959412653
+2026-02-15T15:41:43.205589+00:00 [info     ] dry_run_order                  order_type=FOK price=0.611 side=BUY size=102.04081632653062 token_id=1123907959412653...
+2026-02-15T15:41:43.205829+00:00 [info     ] position_opened                id=pos_2a4ed6621dbb price=0.61 side=DOWN size=50.0
+2026-02-15T15:41:43.206035+00:00 [info     ] entry_executed                 btc_price=69028.61094948805 confidence=1.00 edge=31.00% position_id=pos_2a4ed6621dbb price=0.49 side=DOWN size=50.0
+2026-02-15T15:41:43.373557+00:00 [info     ] exec_price_line                best_ask=0.61 best_bid=0.59 est_exit=0.5845201 limit=0.579 mark_px=0.49 phase=exit token=1123907959412653
+2026-02-15T15:41:43.373801+00:00 [info     ] dry_run_order                  order_type=FAK price=0.579 side=SELL size=81.9672131147541 token_id=1123907959412653...
+2026-02-15T15:41:43.374032+00:00 [info     ] position_closed                daily_pnl=$-26.27 exit_price=0.5845201 id=pos_2a4ed6621dbb pnl=$-2.09
+2026-02-15T15:41:43.374237+00:00 [info     ] exit_executed                  hold_time=0s pnl=$-2.09 position_id=pos_2a4ed6621dbb reason=stop_loss_hit_-19.67%
+2026-02-15T15:41:47.871828+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:41:47.872011+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:41:49.390327+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:41:51.992725+00:00 [info     ] btc_5min_markets_found         count=300
+2026-02-15T15:41:52.115470+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:41:52.195028+00:00 [info     ] reference_price_set            btc_price=$69,019.94 market=1377158
+2026-02-15T15:41:52.195281+00:00 [info     ] reference_price_set            price=69019.94318644748
+2026-02-15T15:41:53.010409+00:00 [warning  ] consecutive_losses             count=12
+2026-02-15T15:41:53.010656+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=50.0
+2026-02-15T15:41:53.201087+00:00 [info     ] exec_price_line                best_ask=0.46 best_bid=0.45 est_entry=0.46898 limit=0.471 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:41:53.201430+00:00 [info     ] dry_run_order                  order_type=FOK price=0.471 side=BUY size=98.0392156862745 token_id=7094488464287135...
+2026-02-15T15:41:53.201737+00:00 [info     ] position_opened                id=pos_26350771e9c0 price=0.46898 side=UP size=50.0
+2026-02-15T15:41:53.201980+00:00 [info     ] entry_executed                 btc_price=69035.3902527456 confidence=1.00 edge=29.00% position_id=pos_26350771e9c0 price=0.51 side=UP size=50.0
+2026-02-15T15:41:58.358676+00:00 [info     ] exec_price_line                best_ask=0.5 best_bid=0.49 est_exit=0.48038925339999994 limit=0.479 mark_px=0.51 phase=exit token=7094488464287135
+2026-02-15T15:41:58.358981+00:00 [info     ] dry_run_order                  order_type=FAK price=0.479 side=SELL size=106.6143545566975 token_id=7094488464287135...
+2026-02-15T15:41:58.359229+00:00 [info     ] position_closed                daily_pnl=$-25.06 exit_price=0.48038925339999994 id=pos_26350771e9c0 pnl=$+1.22
+2026-02-15T15:41:58.359428+00:00 [info     ] exit_executed                  hold_time=5s pnl=$+1.22 position_id=pos_26350771e9c0 reason=momentum_reversal
+2026-02-15T15:41:59.623273+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:41:59.623480+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:42:01.121066+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:42:01.227949+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=100.0
+2026-02-15T15:42:01.411386+00:00 [info     ] exec_price_line                best_ask=0.43 best_bid=0.42 est_entry=0.45044864 limit=0.471 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:42:01.411800+00:00 [info     ] skip_entry_thin_liquidity      available=$88.32 required=$100.00 slippage=4.76% token=7094488464287135
+2026-02-15T15:42:05.879970+00:00 [info     ] btc_5min_markets_found         count=300
+2026-02-15T15:42:05.996316+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:42:06.278782+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=100.0
+2026-02-15T15:42:06.302457+00:00 [info     ] reference_price_set            btc_price=$69,020.17 market=1377158
+2026-02-15T15:42:06.302744+00:00 [info     ] reference_price_set            price=69020.17253191922
+2026-02-15T15:42:06.445575+00:00 [info     ] exec_price_line                best_ask=0.48 best_bid=0.47 est_entry=0.53401405 limit=0.551 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:42:06.450506+00:00 [info     ] skip_entry_thin_liquidity      available=$104.71 required=$100.00 slippage=11.25% token=7094488464287135
+2026-02-15T15:42:11.329484+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:42:11.329754+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:42:12.819767+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:42:19.238859+00:00 [info     ] trade_approved                 market_id=1377158 price=0.51 side=UP size=100.0
+2026-02-15T15:42:19.444774+00:00 [info     ] exec_price_line                best_ask=0.47 best_bid=0.46 est_entry=0.47700876999999997 limit=0.491 phase=entry signal_px=0.51 token=7094488464287135
+2026-02-15T15:42:19.445055+00:00 [info     ] dry_run_order                  order_type=FOK price=0.491 side=BUY size=196.078431372549 token_id=7094488464287135...
+2026-02-15T15:42:19.445283+00:00 [info     ] position_opened                id=pos_104c86dd99fa price=0.47700876999999997 side=UP size=100.0
+2026-02-15T15:42:19.445438+00:00 [info     ] entry_executed                 btc_price=69037.07890071954 confidence=1.00 edge=29.00% position_id=pos_104c86dd99fa price=0.51 side=UP size=100.0
+2026-02-15T15:42:19.836374+00:00 [info     ] exec_price_line                best_ask=0.45 best_bid=0.44 est_exit=0.42237122244995 limit=0.409 mark_px=0.51 phase=exit token=7094488464287135
+2026-02-15T15:42:19.836681+00:00 [warning  ] exit_thin_liquidity            available=$88.55 position_id=pos_104c86dd99fa token=7094488464287135
+2026-02-15T15:42:20.012110+00:00 [info     ] btc_5min_markets_found         count=300
+2026-02-15T15:42:20.146621+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:42:20.633057+00:00 [info     ] reference_price_set            btc_price=$69,021.73 market=1377158
+2026-02-15T15:42:20.633374+00:00 [info     ] reference_price_set            price=69021.72923554732
+2026-02-15T15:42:23.037763+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:42:23.037997+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:42:24.562314+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:42:33.780786+00:00 [info     ] btc_5min_markets_found         count=300
+2026-02-15T15:42:33.908263+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:42:34.265044+00:00 [info     ] reference_price_set            btc_price=$69,011.48 market=1377158
+2026-02-15T15:42:34.265346+00:00 [info     ] reference_price_set            price=69011.48454816632
+2026-02-15T15:42:34.790614+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:42:34.791094+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:42:36.292887+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:42:43.961770+00:00 [info     ] trade_rejected                 reason=already_in_market
+2026-02-15T15:42:46.508623+00:00 [warning  ] clob_ws_disconnected           code=<CloseCode.ABNORMAL_CLOSURE: 1006> reason=
+2026-02-15T15:42:46.508913+00:00 [info     ] clob_ws_reconnecting           delay_s=1.0
+2026-02-15T15:42:47.631570+00:00 [info     ] btc_5min_markets_found         count=300
+2026-02-15T15:42:47.751675+00:00 [info     ] scan_complete                  active=2 current=1377158 new=0 total=3
+2026-02-15T15:42:48.046182+00:00 [info     ] reference_price_set            btc_price=$69,010.65 market=1377158
+2026-02-15T15:42:48.046566+00:00 [info     ] reference_price_set            price=69010.64826423462
+2026-02-15T15:42:48.253004+00:00 [info     ] clob_ws_connected              url=wss://ws-subscriptions-clob.polymarket.com/ws/market
+2026-02-15T15:42:49.145146+00:00 [info     ] trade_rejected                 reason=already_in_market
