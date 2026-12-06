@@ -1,0 +1,10 @@
+{
+  "name": "polymarket-dashboard-runner",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NPM shim to run the Python bot+dashboard from dashboard/",
+  "scripts": {
+    "dev": "cd .. && .\\.venv\\Scripts\\python.exe main.py",
+    "start": "cd .. && .\\.venv\\Scripts\\python.exe main.py"
+  }
+}

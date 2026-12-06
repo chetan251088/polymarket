@@ -1,0 +1,16 @@
+C:\algo\polymarlet\polymarket_bot\main.py:18: DeprecationWarning: 'asyncio.WindowsProactorEventLoopPolicy' is deprecated and slated for removal in Python 3.16
+  asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
+C:\algo\polymarlet\polymarket_bot\main.py:18: DeprecationWarning: 'asyncio.set_event_loop_policy' is deprecated and slated for removal in Python 3.16
+  asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
+2026-02-15T13:45:07.374457+00:00 [info     ] polymarket_btc_scalper         dashboard_port=8080 mode=DRY_RUN version=1.0.0
+2026-02-15T13:45:07.413042+00:00 [info     ] bot_starting                   dry_run=True mode=DRY_RUN
+2026-02-15T13:45:07.420988+00:00 [info     ] database_initialized           path=data/bot.db
+2026-02-15T13:45:07.423406+00:00 [info     ] alerts_disabled               
+2026-02-15T13:45:08.576446+00:00 [error    ] auth_failed                    error='Non-hexadecimal digit found'
+2026-02-15T13:45:08.585770+00:00 [info     ] bot_started                    components=all_initialized
+2026-02-15T13:45:08.610412+00:00 [info     ] chainlink_monitor_started      mode=rtds+fallback
+2026-02-15T13:45:08.614846+00:00 [info     ] scanner_started                interval=10
+2026-02-15T13:45:08.653995+00:00 [info     ] ws_manager_starting           
+2026-02-15T13:45:08.896389+00:00 [warning  ] gamma_request_retry            attempt=1 error='Cannot connect to host gamma-api.polymarket.com:443 ssl:default [Could not contact DNS servers]' path=/events retry_in=0.5s
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8080): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-02-15T13:45:08.912032+00:00 [info     ] bot_exited                    
